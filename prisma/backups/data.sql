@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict wMNf69YBZQIqQl3sg86o2FEndSCllJKTBdFjfMabYI66NaDSKgHZVxaiPIfZ1u6
+-- \restrict svoxyRaxVne2YlcRLGzMRk6UewVWFYLmjArAddnhhhwdWt58BlibKDMcv70Eckx
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -22213,6 +22213,6 @@ SELECT pg_catalog.setval('"public"."puestos_id_puesto_seq"', 500184, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict wMNf69YBZQIqQl3sg86o2FEndSCllJKTBdFjfMabYI66NaDSKgHZVxaiPIfZ1u6
+-- \unrestrict svoxyRaxVne2YlcRLGzMRk6UewVWFYLmjArAddnhhhwdWt58BlibKDMcv70Eckx
 
 RESET ALL;
